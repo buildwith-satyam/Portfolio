@@ -66,7 +66,7 @@ document.onkeydown = function(e) {
 document.addEventListener('visibilitychange',
 function(){
     if(document.visibilityState === "visible"){
-        document.title = "Experience | Portfolio Manish Pandey";
+        document.title = "Experience | Portfolio Satyam Srivastava";
         $("#favicon").attr("href","/assests/images/favicon.png");
     }
     else {

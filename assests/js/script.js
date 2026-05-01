@@ -41,7 +41,7 @@ $(document).ready(function(){
 document.addEventListener('visibilitychange',
 function(){
     if(document.visibilityState === "visible"){
-        document.title = "Portfolio | Manish Pandey";
+        document.title = "Portfolio | Satyam Srivastava";
         $("#favicon").attr("href","assests/images/android-chrome-192x192.png");
     }
     else {
@@ -104,7 +104,7 @@ var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
 var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
 s1.async=true;
-s1.src='https://embed.tawk.to/63cc0562c2f1ac1e202ee5b2/1gnafb2uo';
+// s1.src='https://embed.tawk.to/63cc0562c2f1ac1e202ee5b2/1gnafb2uo';
 s1.charset='UTF-8';
 s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);

@@ -39,6 +39,8 @@ html::-webkit-scrollbar-thumb{
   background: #420177;
 }
 
+
+
 /* navbar starts */
 header{
   position: fixed;
@@ -464,3 +466,4 @@ header .navbar ul li a:hover{
   top: calc(100% - 12rem);
 }
 /* scroll top ends */
+
